@@ -21,47 +21,47 @@ export default function Home() {
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus..</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id.</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus..</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id.</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus..</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id.</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus...</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id..</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus.</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus.</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus.</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus.</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id</div>
         </div>
         <div className="content">
           <div className="box">700 x 400</div>
           <div className="proj">Project Name</div>
-          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus.</div>
+          <div className="para">Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id</div>
         </div>
       </div>
       <br></br>
